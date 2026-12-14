@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            body {
+                background-color: rgb(134, 134, 134);
+                color: white;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            strong {
+                color: #0400fc;
+            }
+        </style>
+    </head>
+    <body>
+        <script>
+            var nome = prompt("Qual o seu nome?");
+            document.write(
+                `Olá <strong>${nome}</strong>, seu nome tem ${nome.length} letras.<br>`,
+            );
+            document.write(
+                `Seu nome em maiúsculo fica <strong>${nome.toLocaleUpperCase()}</strong>.<br>`,
+            );
+            document.write(
+                `Seu nome em minúsculo é <strong>${nome.toLocaleLowerCase()}.</strong`,
+            );
+
+            // .length : Serve para contar quantos caractere tem.
+            // .toLocaleUpperCase() : Serve para deixar os caractere  maiúsculo.
+            // .toLocaleLowerCase() : Serve para deixar os caracteres minúsculo.
+        </script>
+    </body>
+</html>
