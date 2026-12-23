@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Somando Números</title>
+        <style>
+            body {
+                font: normal 15pt arial;
+            }
+
+            input {
+                border: none;
+                border-bottom: 2px solid black;
+                outline: none;
+            }
+
+            button {
+                border: none;
+                background-color: blue;
+                color: white;
+                padding: 5px;
+                border-radius: 10px;
+                box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.374);
+                margin-top: 20px;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Somando Valores</h1>
+
+        <label for="Número 1:"><input type="number" id="numero1" /></label>
+        +
+        <label for="Número 2:"><input type="number" id="numero2" /></label>
+        =
+        <span id="res"></span>
+        <br />
+        <button onclick="somar()">Calcular</button>
+
+        <script>
+            function somar() {
+                const n1 = document.getElementById("numero1");
+                const n2 = document.getElementById("numero2");
+                const res = document.getElementById("res");
+                const num1 = Number(n1.value);
+                const num2 = Number(n2.value);
+                const s = num1 + num2;
+
+                res.innerHTML = `<strong>${s}</strong>`;
+            }
+        </script>
+    </body>
+</html>

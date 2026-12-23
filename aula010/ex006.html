@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Eventos DOM</title>
+        <style>
+            div#area {
+                font: normal 20pt arial;
+                background-color: #10a428;
+                color: black;
+                width: 200px;
+                height: 200px;
+                line-height: 200px;
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <div
+            id="area"
+        >
+            Interaja...
+        </div>
+
+        <script>
+            const area = document.getElementById("area");
+
+            area.addEventListener("click", clicar);
+            area.addEventListener("mouseenter", hover);
+            area.addEventListener("mouseout", sair);
+            area.addEventListener("mousemove", mouver);
+            area.addEventListener("mousedown", pre_ciona);
+            area.addEventListener("mouseup", solta);
+
+            function clicar() {
+                area.innerText = "Clicou!";
+                area.style.background = "red";
+            }
+
+             function hover() {
+                 area.innerText = "Entrou!";
+                 area.style.background = "blue";
+             }
+
+            function sair() {
+                area.innerText = "Saiu!";
+                area.style.background = "green";
+            }
+
+              function mouver() {
+                 area.innerText = 'Movendo!'
+                 area.style.background = "black"
+              }
+
+             function pre_ciona() {
+                 area.innerText = "Precionando!";
+                 area.style.background = "yellow";
+             }
+
+             function solta() {
+                 area.innerText = "aaaaaaaaa";
+                 area.style.background = "blueviolet";
+             }
+        </script>
+    </body>
+</html>
