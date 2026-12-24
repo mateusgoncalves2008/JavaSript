@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>DETRAM</title>
+        <style>
+            body {
+                font: normal 10pt arial;
+            }
+
+            span {
+                font-size: 15px;
+            }
+
+            .caixa {
+                background-color: rgba(103, 103, 255, 0.763);
+                border-radius: 15px;
+                padding: 10px;
+            }
+
+            input {
+                margin-top: 15px;
+                padding: 3px;
+                outline: none;
+            }
+
+            button {
+                border: none;
+                background-color: red;
+                border-radius: 5px;
+                padding: 5px;
+                font-size: 13px;
+            }
+
+            h5 {
+                font-size: 1rem;
+                margin-top: 10px;
+                margin-bottom: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="pai">
+            <div class="caixa">
+                <h1>Sistema de Multas</h1>
+                <h2>maximo: 100km/h</h2>
+                <input type="number" id="vel" />
+                <button type="button" onclick="calcular()">Verificar</button>
+                <h5>Velocidade: <span id="km"></span></h5>
+                <h5>Motivo: <span id="motivo"></span></h5>
+
+                <h1>-----------------------------------------------------</h1>
+
+                <p>
+                    <strong>Menor que 10:</strong> Lembra de anda com cinto de
+                    segurança e boa viagem!!.
+                </p>
+                <p>
+                    <strong>Maior que 10:</strong> Você esta muito a baixo da
+                    velocidade permitida, cuidado, pode causar um acidente!!!.
+                </p>
+                <p>
+                    <strong>Maior que 100:</strong> Você ultrapassou o limite de
+                    velocidade, por causa disso você será multado em R$200.00.
+                </p>
+            </div>
+        </div>
+
+        <script>
+            function calcular() {
+                const velo = Number(vel.value);
+                km.innerText = `${velo}km/h`;
+                if (velo >= 100) {
+                    motivo.innerText = `Você ultrapassou o limite de velocidade, por causa disso você será multado em R$200.00.`;
+                    km.style.color = "red";
+                    motivo.style.color = "red";
+                } else if (velo <= 10) {
+                    motivo.innerText = `Você esta muito a baixo da velocidade permitida, cuidado, pode causar um acidente!!!`;
+                    motivo.style.color = "blue";
+                } else {
+                    motivo.innerText ="Lembra de anda com cinto de segurança e boa viagem!! :)";
+                    km.style.color = "green";
+                    motivo.style.color = "green";
+                }
+            }
+        </script>
+    </body>
+</html>
