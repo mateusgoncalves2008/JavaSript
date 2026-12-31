@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Modelo de Exercício</title>
+        <link rel="stylesheet" href="estilo.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Vamos contar</h1>
+        </header>
+        <section>
+            <div>
+                <p>
+                    Inicio:
+                    <input
+                        type="number"
+                        id="txtinicio"
+                        placeholder="Digita o Inicio:"
+                    />
+                </p>
+
+                <p>
+                    Fim:
+                    <input
+                        type="number"
+                        id="txtfim"
+                        placeholder="Digita o Fim:"
+                    />
+                </p>
+
+                <p>
+                    Passo:
+                    <input
+                        type="number"
+                        id="txtpasso"
+                        placeholder="Digita o Passo:"
+                    />
+                </p>
+
+                <button type="button" onclick="contar()">Contar</button>
+            </div>
+            <div><p id="res">Preparando contagem...</p></div>
+        </section>
+        <footer><p>&copy;CursoemVideo</p></footer>
+        <script src="script.js"></script>
+    </body>
+</html>
