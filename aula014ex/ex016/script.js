@@ -3,21 +3,23 @@ function contar() {
     const fim = Number(document.getElementById("txtfim").value);
     const passo = Number(document.getElementById("txtpasso").value);
     let res = document.getElementById("res");
-    let texto = "";
 
-    if (inicio == null && 0) {
-        alert("IMpossivel");
-    } 
-
-    for (let i = inicio; i <= fim; i += passo) {
-        texto += i + " 👉 ";
-
-        /*
-    
-             i + " "  é feito primeiro. Pega o número (ex.: 3) e cola um espaço nele, virando o pedaço "3 ".
-            texto += ... pega esse pedaço e cola no final do que já está em texto, guardando o resultado de volta na caixinha.
-    
-            */
+    if (inicio == 0 || fim == 0 || passo == 0) {
+        alert("[ERRO] Faltam dados!!");
+    } else {
+        res.innerHTML = "Contando:";
+        if (inicio < final) {
+            //Contagem crescente
+            for (let i = inicio; i <= fim; i += passo) {
+                res.innerHTML += `${i} 👉`;
+            }
+            res.textContent = `Resultado: ${texto} 🏁 `;
+        } else {
+            //Contagem regressiva
+            for (let i = inicio; i >= fim; i -= passo) {
+                res.innerHTML += `${i} 👉`;
+            }
+        }
+        res.textContent = `Resultado: ${texto} 🏁 `;
     }
-    res.textContent = `Resultado: ${texto} 🏁 `;
 }

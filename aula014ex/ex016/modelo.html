@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Modelo de Exercício</title>
+        <title>Super Contador</title>
         <link rel="stylesheet" href="estilo.css" />
     </head>
     <body>
@@ -11,12 +11,13 @@
             <h1>Vamos contar</h1>
         </header>
         <section>
-            <div>
+            <div id="dados">
                 <p>
                     Inicio:
                     <input
                         type="number"
                         id="txtinicio"
+                        name="inicio"
                         placeholder="Digita o Inicio:"
                     />
                 </p>
@@ -26,6 +27,7 @@
                     <input
                         type="number"
                         id="txtfim"
+                        name="fim"
                         placeholder="Digita o Fim:"
                     />
                 </p>
@@ -35,6 +37,7 @@
                     <input
                         type="number"
                         id="txtpasso"
+                        name="passo"
                         placeholder="Digita o Passo:"
                     />
                 </p>
