@@ -1,25 +1,37 @@
 function contar() {
-    const inicio = Number(document.getElementById("txtinicio").value);
-    const fim = Number(document.getElementById("txtfim").value);
-    const passo = Number(document.getElementById("txtpasso").value);
+    let ini = document.getElementById("txtinicio");
+    let fim = document.getElementById("txtfim");
+    let passo = document.getElementById("txtpasso");
     let res = document.getElementById("res");
 
-    if (inicio == 0 || fim == 0 || passo == 0) {
-        alert("[ERRO] Faltam dados!!");
+    if (
+        ini.value.length == 0 ||
+        fim.value.length == 0 ||
+        passo.value.length == 0
+    ) {
+        res.innerHTML = "Impossivel contar!";
+        // alert("[ERRO] Faltam dados!!");
     } else {
-        res.innerHTML = "Contando:";
-        if (inicio < final) {
-            //Contagem crescente
-            for (let i = inicio; i <= fim; i += passo) {
+        let i = Number(ini.value);
+        let f = Number(fim.value);
+        let p = Number(passo.value);
+
+        res.innerHTML = "Contando: <br>";
+        if (p <= 0) {
+            alert("Passo inválido! Considerando PASSO 1");
+            p = 1;
+        }
+        if (i < f) {
+            // Contagem crescente
+            for (let c = i; c <= f; c += p) {
                 res.innerHTML += `${i} 👉`;
             }
-            res.textContent = `Resultado: ${texto} 🏁 `;
         } else {
-            //Contagem regressiva
-            for (let i = inicio; i >= fim; i -= passo) {
-                res.innerHTML += `${i} 👉`;
+            // Contagem regressiva
+            for (let c = i; c >= f; c -= p) {
+                res.innerHTML += `${c} 👉`;
             }
         }
-        res.textContent = `Resultado: ${texto} 🏁 `;
+        res.innerHTML += "🏁";
     }
 }
